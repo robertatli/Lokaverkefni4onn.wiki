@@ -1,1 +1,1 @@
-Núverandi version af síðunni - http://46.101.33.72/VSH2B/Lokaverkefni/
+Núverandi version af síðunni - http://46.101.33.72/VSH2B/LokaverkefniVSH2B/
