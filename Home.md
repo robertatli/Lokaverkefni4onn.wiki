@@ -6,3 +6,6 @@ Gert einfalt draft af síðu, tengt við api og náð í gögnin þaðan. notað
 
 ## 28.04.2017 - Moment.js
 Bætti við moment.js og tímasetningu fyrir sýningar, lagaði þannig að auðveldara væri að sjá staðsetningu á sýningum þegar það er hoverað yfir staðsetinguna. Gerði ekkert með tag systemið, það er ennþá í ólagi.
+
+## 30.04.2017 - Filter tags
+Reyndi að laga filter tags systemið, setti inn auka testing síðu fyrir það, komst að því að það keyrir á sama tíma og $.ajax og getur því ekki fengið gögnin sem þarf til að gera til buttonana.
