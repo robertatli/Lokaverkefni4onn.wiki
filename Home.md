@@ -9,3 +9,6 @@ Bætti við moment.js og tímasetningu fyrir sýningar, lagaði þannig að auð
 
 ## 30.04.2017 - Filter tags
 Reyndi að laga filter tags systemið, setti inn auka testing síðu fyrir það, komst að því að það keyrir á sama tíma og $.ajax og getur því ekki fengið gögnin sem þarf til að gera til buttonana.
+
+## 02.05.2017 - Filter tags
+Lagaði Filter tags systemið.
