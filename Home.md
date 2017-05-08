@@ -12,3 +12,6 @@ Reyndi að laga filter tags systemið, setti inn auka testing síðu fyrir það
 
 ## 02.05.2017 - Filter tags
 Lagaði Filter tags systemið.
+
+## 06.05.2017 - Searchbar
+Setti inn searchbar og lagaði nokkra hluti til að láta allt lýta betur út.
